@@ -1,8 +1,7 @@
-<h1 align="center">🏛️ The Writeup Palace</h1>
+<h1 align="center">The Writeup Palace</h1>
 
 <p align="center">
-  <b>Every solve, written down. Every teammate, learning from it.</b><br>
-  <sub>The team's private library of CTF writeups: practice, prove it, pass it on.</sub>
+  Team CTF writeups: rev, pwn, web, crypto, forensics, misc.
 </p>
 
 <p align="center">
@@ -15,33 +14,33 @@
 </p>
 
 <p align="center">
-  <a href="INDEX.md"><b>📚 Browse the index</b></a> ·
-  <a href="CONTRIBUTING.md"><b>✍️ Write one</b></a> ·
-  <a href="templates/writeup.md"><b>📄 Template</b></a>
+  <a href="INDEX.md"><b>Index</b></a> ·
+  <a href="CONTRIBUTING.md"><b>Contributing</b></a> ·
+  <a href="templates/writeup.md"><b>Template</b></a>
 </p>
 
 ---
 
-## 🗺️ The wings
+## Categories
 
-| | Category | What lives here |
-|:-:|---|---|
-| 🧩 | [`rev`](writeups/rev) | crackmes, keygens, obfuscation, VMs |
-| 💥 | [`pwn`](writeups/pwn) | stack, ROP, format strings, heap |
-| 🌐 | [`web`](writeups/web) | injection, auth bypass, SSRF, deserialization |
-| 🔐 | [`crypto`](writeups/crypto) | classical ciphers, RSA, XOR, bad randomness |
-| 🔎 | [`forensics`](writeups/forensics) | pcaps, memory dumps, stego, disk images |
-| 🎲 | [`misc`](writeups/misc) | OSINT, jails, everything else |
+| Category | Covers |
+|---|---|
+| [`rev`](writeups/rev) | crackmes, keygens, obfuscation, VMs |
+| [`pwn`](writeups/pwn) | stack, ROP, format strings, heap |
+| [`web`](writeups/web) | injection, auth bypass, SSRF, deserialization |
+| [`crypto`](writeups/crypto) | classical ciphers, RSA, XOR, bad randomness |
+| [`forensics`](writeups/forensics) | pcaps, memory dumps, stego, disk images |
+| [`misc`](writeups/misc) | OSINT, jails, everything else |
 
-## 🏆 Who's showing up
+## Activity
 
-[**INDEX.md**](INDEX.md) keeps the leaderboard: writeups per person, how many in the last 7 days, and each person's latest. Git keeps the receipts:
+[INDEX.md](INDEX.md) lists writeups per author: total, last 7 days, and latest. Commit history per author:
 
 ```bash
 git shortlog -sn -- writeups/
 ```
 
-## ✍️ Add a writeup in 4 steps
+## Adding a writeup
 
 1. **Make a folder:** `writeups/<category>/<event>--<challenge>--<you>/`
 2. **Write** `README.md` inside it from [`templates/writeup.md`](templates/writeup.md). Screenshots and `solve.py` go in the same folder.
@@ -50,21 +49,21 @@ git shortlog -sn -- writeups/
 
 ```
 writeups/pwn/picoctf-2024--heap-0--jdelacruz/
-├── README.md        ← the writeup
-├── 1-ghidra.png     ← screenshots
-└── solve.py         ← solve script
+├── README.md        the writeup
+├── 1-ghidra.png     screenshots
+└── solve.py         solve script
 ```
 
 Full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 > [!WARNING]
-> **Never post a writeup for a CTF that is still running.** Always redact flags: `picoCTF{REDACTED}`. One leak can get the team disqualified.
+> No writeups for a CTF that is still running. Redact flags: `picoCTF{REDACTED}`.
 
-## 🪟 Two ways in
+## Reading
 
 | Obsidian | GitHub / any editor |
 |---|---|
-| Clone, then **Open folder as vault**. Links, templates and paste-to-folder screenshots are already configured. | Start at [INDEX.md](INDEX.md) and click through. Everything is plain Markdown. |
+| Clone the repo and open the folder as a vault. Link, template and attachment settings are included. | Start at [INDEX.md](INDEX.md). Everything is plain Markdown. |
 
 <details>
 <summary><b>Obsidian settings shipped in this repo</b></summary>
@@ -78,4 +77,4 @@ Full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-<p align="center"><sub>Maintained by Antonio B. Garcia Jr. · Private repo, team members only</sub></p>
+<p align="center"><sub>Maintained by Antonio B. Garcia Jr.</sub></p>
