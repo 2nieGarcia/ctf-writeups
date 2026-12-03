@@ -1,0 +1,14 @@
+# Obsidian: share only link/template settings, not personal workspace
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/templates.json
+.trash/
+
+# OS / Python / debugging leftovers
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+core
+core.*
+.gdb_history
